@@ -50,6 +50,8 @@ titles to access recordings and slides.
 
 <!-- winter/spring 2027 webinars: -->
 <!-- Jiarui (Jerry) or Charles will do a useGalaxy webinar in March => give the dates to Jerry -->
+<!-- hoping to host a ML+MD webinar from ACENET -->
+<!-- good idea to repeat the backup webinar: DAR + borg + vykar -->
 
 ## [Online courses]{#courses}
 
