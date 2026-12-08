@@ -355,6 +355,34 @@ Click on each webinar for its recording and materials.
 
 <div style="display: flex; flex-direction: column; gap: 6px;">
 <!-- ========================================================================================== -->
+<!-- ========================================================================================== -->
+<!-- ========================================================================================== -->
+<!-- ========================================================================================== -->
+
+<details style="margin: 0; padding: 0;">
+<summary style="line-height: 1.2; margin: 0; padding: 2px 0;">
+<span style="font-size: 1.2em;">Productivity meets performance: domain-decomposed stencils</span> (2026-Dec-08)
+</summary>
+<br>
+<p>
+These days, with LLMs at our fingertips, writing code has become easy. Writing parallel code is relatively
+easy, too. But writing code that scales efficiently without bottlenecks is more challenging. Getting the best
+possible performance out of the available hardware is harder still.
+</p><p>
+In this webinar, we solve and benchmark a tightly coupled 3D numerical problem in C+MPI and Chapel, comparing
+their performance. We walk through the code optimization process, examining how performance scales with
+increasing problem sizes and numbers of nodes and CPU cores, while accounting for hardware limitations and
+bottlenecks. The goal is to demonstrate a workflow based on understanding performance and making informed
+decisions rather than simply throwing more hardware at the problem.
+</p>
+<ul>
+	<li>Speaker: Alex Razoumov</li>
+	<li><a href="https://folio.vastcloud.org/performance.html" target="_blank">Online notes</a></li>
+</ul>
+<!-- <div class="video-container" data-url="https://www.youtube.com/embed/videoIDstring"></div> -->
+<br>
+</details>
+<!-- ========================================================================================== -->
 <details style="margin: 0; padding: 0;">
 <summary style="line-height: 1.2; margin: 0; padding: 2px 0;">
 <span style="font-size: 1.2em;">GPU computing with Chapel</span> (2024-Oct-01)
