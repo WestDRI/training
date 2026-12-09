@@ -379,7 +379,7 @@ decisions rather than simply throwing more hardware at the problem.
 	<li>Speaker: Alex Razoumov</li>
 	<li><a href="https://folio.vastcloud.org/performance.html" target="_blank">Online notes</a></li>
 </ul>
-<!-- <div class="video-container" data-url="https://www.youtube.com/embed/videoIDstring"></div> -->
+<div class="video-container" data-url="https://www.youtube.com/embed/L4vROin9cj8"></div>
 <br>
 </details>
 <!-- ========================================================================================== -->
