@@ -74,7 +74,7 @@ interaction. Popular introductory topics are repeated throughout the year.
 | HPC Python | Nov-05,<br>Nov-12 | Alex Razoumov | <!-- Marie vacation Nov-09-13, Calgary training summit Nov-04-06 -->
 | Numba JIT compilation to CUDA kernels | Nov-19 | Alex Razoumov |
 | Deep learning with PyTorch | Nov-26,<br>Dec-03 | Marie-Hélène Burle |
-| [Gen-AI with PyTorch for simulation data](https://forms.gle/SXkaJZtdDLxD4rbX9) | Dec-10 | Alex Razoumov |
+| Gen-AI with PyTorch for simulation data | Dec-10 | Alex Razoumov |
 | [Bring your questions & problems](https://forms.gle/3exrfA37XjVx7ZDx6) | Dec-17 | Marie-Hélène Burle<br>& Alex Razoumov |
 
 <!-- winter/spring 2027 courses: -->
