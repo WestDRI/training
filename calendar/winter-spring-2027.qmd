@@ -42,6 +42,14 @@ titles to access recordings and slides.
 | [title](registration link) | Jan-?? | speaker |
 | [useGalaxy](registration link) | in March | Jiarui (Jerry) or Charles | <!-- give the dates to Jerry -->
 
+Tue Jan-05 Jan-12 Jan-19 Jan-26 Feb-02 Feb-09 Feb-16 Feb-23 Mar-02 Mar-09 Mar-16 Mar-23 Mar-30 Apr-06 Apr-13 Apr-20 Apr-27 May-04 May-11 May-18 May-25
+
+
+
+
+
+
+
 <!-- hoping to host a ML+MD webinar from ACENET -->
 <!-- good idea to repeat the backup webinar: DAR + borg + vykar -->
 
@@ -59,6 +67,14 @@ interaction. Popular introductory topics are repeated throughout the year.
 | TOPIC | DATES | INSTRUCTOR |
 | ------------ | ----- | ---------- |
 | [title](registration link) | Jan-?? | speaker |
+
+Thu Jan-07 Jan-14 Jan-21 Jan-28 Feb-04 Feb-11 Feb-18 Feb-25 Mar-04 Mar-11 Mar-18 Mar-25 Apr-01 Apr-08 Apr-15 Apr-22 Apr-29 May-06 May-13 May-20 May-27
+
+
+
+
+
+
 
 <!-- certainly repeat bash, HPC, add Julia and Chapel -->
 <!-- no Git for the rest of the school year (too few attendees in October) -->
