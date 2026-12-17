@@ -42,14 +42,13 @@ titles to access recordings and slides.
 | title | Jan-26 | speaker |
 | title | Feb-09 | speaker |
 | title | Feb-23 | speaker |
-| title | Mar-09 | speaker |
+| useGalaxy | Mar-09 | Jiarui or Charles |
 | title | Mar-23 | speaker |
 | title | Apr-06 | speaker |
 | title | Apr-20 | speaker |
 | title | May-04 | speaker |
 | title | May-18 | speaker |
 
-<!-- useGalaxy in March | Jiarui (Jerry) or Charles -- give the dates to Jerry -->
 <!-- hoping to host a ML+MD webinar from ACENET -->
 <!-- good idea to repeat the backup webinar: DAR + borg + vykar -->
 
