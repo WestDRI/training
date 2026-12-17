@@ -64,7 +64,7 @@ instead of pandas for DataFrames in Python.
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/python/wb_polars2" target="_blank">Online slides</a> and the <a href="https://mint.westdri.ca/python/wb_polars2" target="_blank">webinar page</a></li>
+	<li><a href="https://mint.westdri.ca/python/wb_polars2" target="_blank">Webinar page with slides</a> and the <a href="https://mint.westdri.ca/python/wb_polars2" target="_blank">webinar page</a></li>
 	<li><a href="https://mint.westdri.ca/python/hpc_polars" target="_blank">Our Polars DataFrames course</a></li>
 	<li><a href="https://mint.westdri.ca/python/gpu_cudf" target="_blank">Our upcoming course on using Polars on a GPU</a></li>
 	<li><a href="https://docs.pola.rs" target="_blank">Polars official documentation</a></li>
@@ -186,7 +186,7 @@ as convenient.
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/python/wb_polars" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/python/wb_polars" target="_blank">Webinar page with slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=U5Gl_X6Z7Lk width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/U5Gl_X6Z7Lk"></div>
@@ -239,7 +239,7 @@ a more organized and reproducible fashion.
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/ai/wb_dvc" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/ai/wb_dvc" target="_blank">Webinar page with slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=2MQVF78FRKs width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/2MQVF78FRKs"></div>

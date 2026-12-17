@@ -245,7 +245,7 @@ high-quality vector graphics). We also show how to run Makie in the Alliance clu
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
 	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/makie20221026.pdf" target="_blank">PDF slides</a></li>
-	<li><a href="https://julia.westdri.ca/webinars/makie" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/julia/wb_makie" target="_blank">Webinar page with slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=nmAv2bW9Y2I width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/nmAv2bW9Y2I"></div>

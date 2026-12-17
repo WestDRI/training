@@ -275,7 +275,8 @@ completions and narrowing selections").
 <ul>
 	<li>Speakers: Marie-Hélène Burle and Alex Razoumov</li>
 	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/favouriteCLITools20220316.pdf" target="_blank">PDF slides</a></li>
-	<li><a href="https://slides.westdri.ca/tools/#" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/tools/wb_tools2" target="_blank">Webinar page</a></li>
+	<li><a href="https://slides.westdri.ca/tools/#" target="_blank">Slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=nshNKPFDrV8 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/nshNKPFDrV8"></div>
@@ -289,9 +290,7 @@ completions and narrowing selections").
 <br>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://westgrid-cli.netlify.com/webinars/cli_tools.html" target="_blank">Webinar page</a></li>
-	<li><a href="https://westgrid-cli.netlify.com/webinars/cli_tools.html#headline-4" target="_blank">Comments & questions</a></li>
-	<li><a href="https://westgrid-webinars.netlify.com/cli_tools#" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/tools/wb_tools1" target="_blank">Webinar page</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=BFKT7aj-i80 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/BFKT7aj-i80"></div>
@@ -331,7 +330,7 @@ commands.
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/tools/wb_lazygit" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/tools/wb_lazygit" target="_blank">Webinar page with slides</a></li>
 	<li><a href="https://github.com/rothgar/awesome-tuis" target="_blank">Awesome TUIs</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=1a2nrwfqNGI width="100%" height="500px" >}} -->
@@ -398,7 +397,7 @@ editing tools.
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/tools/wb_typst" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/tools/wb_typst" target="_blank">Webinar page with slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=ikzj8OWr0gk width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/ikzj8OWr0gk"></div>
@@ -419,7 +418,7 @@ also with Python and Julia code blocks, adding new functionality to the old tool
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/tools/quarto_webinar.html" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/tools/wb_quarto.html" target="_blank">Webinar page with slides</a></li>
 	<li><a href="https://quarto.org/docs/guide" target="_blank">Quarto documentation</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=0NtyFuA_yNU width="100%" height="500px" >}} -->
@@ -455,7 +454,7 @@ In this webinar, I demo these packages and show you how to install them and set 
 </p>
 <ul>
 	<li>Marie-Hélène Burle: </li>
-	<li><a href="https://mint.westdri.ca/emacs/wb_llms" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/emacs/wb_llms" target="_blank">Webinar page with slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=qUcHbOANVns width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/qUcHbOANVns"></div>
@@ -479,7 +478,7 @@ them. Finally, I demo how the package Polymode allows to embed sections of a typ
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
 	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_modes" target="_blank">Webinar front page</a></li>
-	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_modes" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_modes" target="_blank">Webinar page with slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=42PYq9rjNr0 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/42PYq9rjNr0"></div>
@@ -502,7 +501,7 @@ bringing great speed and sleekness to the user experience.
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_new_tools" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_new_tools" target="_blank">Webinar page with slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=SOxlQ7ogplA width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/SOxlQ7ogplA"></div>
@@ -523,7 +522,7 @@ can't let go of Emacs, then show how it can be used as a programming IDE for Pyt
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_ide" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_ide" target="_blank">Webinar page with slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=rt0SpxuOuUs width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/rt0SpxuOuUs"></div>
