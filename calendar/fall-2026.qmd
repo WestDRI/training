@@ -75,7 +75,7 @@ interaction. Popular introductory topics are repeated throughout the year.
 | Numba JIT compilation to CUDA kernels | Nov-19 | Alex Razoumov |
 | Deep learning with PyTorch | Nov-26,<br>Dec-03 | Marie-Hélène Burle |
 | Gen-AI with PyTorch for simulation data | Dec-10 | Alex Razoumov |
-| [Bring your questions & problems](https://forms.gle/3exrfA37XjVx7ZDx6) | Dec-17 | Marie-Hélène Burle<br>& Alex Razoumov |
+| Bring your questions & problems | Dec-17 | Marie-Hélène Burle<br>& Alex Razoumov |
 
 <!-- winter/spring 2027 courses: -->
 <!-- certainly repeat bash, HPC, add Julia and Chapel -->
