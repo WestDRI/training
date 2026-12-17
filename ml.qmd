@@ -73,7 +73,7 @@ of JAX's principles and functioning.
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/ai/wb_jax_slides#title-slide" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/ai/wb_jax" target="_blank">Online slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=tk3x9x0eqPU width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/tk3x9x0eqPU"></div>

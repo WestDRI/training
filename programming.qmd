@@ -184,7 +184,7 @@ various packages for parallelization, as well as using C++ from inside R to spee
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/r/hpc_intro_slides.html#/title-slide" target="_blank">Online slides</a> (use ←/→ keys to navigate)</li>
+	<li><a href="https://mint.westdri.ca/r/hpc_intro.html#/title-slide" target="_blank">Online slides</a> (use ←/→ keys to navigate)</li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=mxkhOHdN2Hw width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/mxkhOHdN2Hw"></div>

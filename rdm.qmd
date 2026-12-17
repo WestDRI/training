@@ -64,7 +64,7 @@ instead of pandas for DataFrames in Python.
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/python/wb_polars2_slides" target="_blank">Online slides</a> and the <a href="https://mint.westdri.ca/python/wb_polars2" target="_blank">webinar page</a></li>
+	<li><a href="https://mint.westdri.ca/python/wb_polars2" target="_blank">Online slides</a> and the <a href="https://mint.westdri.ca/python/wb_polars2" target="_blank">webinar page</a></li>
 	<li><a href="https://mint.westdri.ca/python/hpc_polars" target="_blank">Our Polars DataFrames course</a></li>
 	<li><a href="https://mint.westdri.ca/python/gpu_cudf" target="_blank">Our upcoming course on using Polars on a GPU</a></li>
 	<li><a href="https://docs.pola.rs" target="_blank">Polars official documentation</a></li>

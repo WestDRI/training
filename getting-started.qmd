@@ -195,7 +195,7 @@ and give live demos.
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/bash/wb_tools3_slides" target="_blank">Webinar slides</a></li>
+	<li><a href="https://mint.westdri.ca/bash/wb_tools3" target="_blank">Webinar slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=Vqg6B5fVkD0 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/Vqg6B5fVkD0"></div>
@@ -479,7 +479,7 @@ them. Finally, I demo how the package Polymode allows to embed sections of a typ
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
 	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_modes" target="_blank">Webinar front page</a></li>
-	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_modes_slides#title-slide" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_modes" target="_blank">Online slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=42PYq9rjNr0 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/42PYq9rjNr0"></div>
@@ -523,7 +523,7 @@ can't let go of Emacs, then show how it can be used as a programming IDE for Pyt
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_ide_slides#title-slide" target="_blank">Online slides</a></li>
+	<li><a href="https://mint.westdri.ca/emacs/wb_emacs_ide" target="_blank">Online slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=rt0SpxuOuUs width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/rt0SpxuOuUs"></div>
