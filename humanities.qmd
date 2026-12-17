@@ -86,7 +86,7 @@ and discuss all steps from taking initial images to building and displaying a fi
 </p>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/photogrammetry20240220.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/photogrammetry20240220.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=JwNKSATAhco width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/JwNKSATAhco"></div>
@@ -110,8 +110,8 @@ millions of texts and can work for any input language.
 </p>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/texts20231128.pdf" target="_blank">PDF slides</a></li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/texts20231128.zip" target="_blank">All scripts</a> from the presentation (ZIP file)</li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/texts20231128.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/compressed/texts20231128.zip" target="_blank">All scripts</a> from the presentation (ZIP file)</li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=8kZaCbDvzcU width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/8kZaCbDvzcU"></div>
@@ -141,7 +141,7 @@ millions of texts and can work for any input language.
 <br>
 <ul>
 	<li>Speaker: Megan Meredith-Lobay</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/explorationDH20210512.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/explorationDH20210512.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=wLU3dDkLokQ width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/wLU3dDkLokQ"></div>
@@ -186,7 +186,7 @@ millions of texts and can work for any input language.
 <br>
 <ul>
 	<li>Speaker: Ian Percel</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/textParsing20190206.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/textParsing20190206.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=iH0jxOY3YiI width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/iH0jxOY3YiI"></div>
@@ -200,7 +200,7 @@ millions of texts and can work for any input language.
 <br>
 <ul>
 	<li>Speaker: John Simpson</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/gettingStartedCloud20181128.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/gettingStartedCloud20181128.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=dzrzjpXPC6M width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/dzrzjpXPC6M"></div>
@@ -214,7 +214,7 @@ millions of texts and can work for any input language.
 <br>
 <ul>
 	<li>Speaker: Megan Meredith-Lobay</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/ccToolsHumanitiesSocialSciences20170921.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/ccToolsHumanitiesSocialSciences20170921.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=5p201-BcVLo width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/5p201-BcVLo"></div>

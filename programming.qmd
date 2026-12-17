@@ -140,7 +140,7 @@ tightly coupled parallel problem.
 <br>
  <ul>
   <li>Speaker: Alex Razoumov</li>
-  <li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/xarray20200930.pdf" target="_blank">PDF slides</a></li>
+  <li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/xarray20200930.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=xdrcMi_FB8Q width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/xdrcMi_FB8Q"></div>
@@ -155,7 +155,7 @@ tightly coupled parallel problem.
 <ul>
 	<li>Speaker: Chris Want</li>
 	<li><a href="https://github.com/ualberta-rcg/wg-dask-webinar" target="_blank">Python notebook with an interactive slide deck on GitHub</a></li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/dask20191016.ipynb.gz" target="_blank">Python notebook as a gzipped file</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/other/dask20191016.ipynb.gz" target="_blank">Python notebook as a gzipped file</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=uGy5gT2vLdI width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/uGy5gT2vLdI"></div>
@@ -283,7 +283,7 @@ experiments:
 <br>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/threadsx20220202.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/threadsx20220202.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=ZYzlhp-W0a8 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/ZYzlhp-W0a8"></div>
@@ -324,7 +324,7 @@ a Julia set, and an N-body solver. We run the examples on a multi-core laptop an
 </p>
 <ul>
 	<li>Speakers: Alex Razoumov and Marie-Hélène Burle</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/julia20210317.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/julia20210317.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=2SafLn0xJKY width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/2SafLn0xJKY"></div>
@@ -423,7 +423,7 @@ In this webinar, we guide you through Chapel's key GPU programming features with
 <br>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/cFromChapel20200318.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/cFromChapel20200318.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=zkTeKlZe2Ag width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/zkTeKlZe2Ag"></div>
@@ -437,7 +437,7 @@ In this webinar, we guide you through Chapel's key GPU programming features with
 <br>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/unstructured20190417.zip" target="_blank">ZIP file</a>with slides and sample codes</li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/compressed/unstructured20190417.zip" target="_blank">ZIP file</a>with slides and sample codes</li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=UTu0z_W0-FM width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/UTu0z_W0-FM"></div>
@@ -504,7 +504,7 @@ publish our own packages to make it trivial for users to access our code.
 </p>
 <ul>
 	<li>Speaker: Manuel Drehwald (UofT, NVIDIA)</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/rust20261110.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/rust20261110.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <div class="video-container" data-url="https://www.youtube.com/embed/v7Iep7dRU-k"></div>
 <br>
@@ -536,7 +536,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Patrick Mann</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/boostMPI20180509.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/boostMPI20180509.pdf" target="_blank">PDF slides</a></li>
 	<li><a href="https://github.com/WestGrid/boostWebinar" target="_blank">Repository with example codes</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=P3kMdyka0XI width="100%" height="500px" >}} -->
@@ -571,7 +571,7 @@ The topics covered include:
 </ul>
 <ul>
 	<li>Speaker: Ali Kerrache</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/introParallelProgrammingOpenMP201710.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/introParallelProgrammingOpenMP201710.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=LL3TAHpxOig width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/LL3TAHpxOig"></div>
@@ -593,7 +593,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Tyson Whitehead</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/valgrind20190220.zip" target="_blank">ZIP file with slides, handout, and code examples</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/compressed/valgrind20190220.zip" target="_blank">ZIP file with slides, handout, and code examples</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=-VDiEe9hxC4 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/-VDiEe9hxC4"></div>
@@ -615,7 +615,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Sumit Tandon</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/MATLAB20181031.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/MATLAB20181031.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=LFxTqte_Msc width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/LFxTqte_Msc"></div>

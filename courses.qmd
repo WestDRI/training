@@ -58,7 +58,7 @@ primary focus on research audiences.
 
 You can click on full-day courses for more information. Shorter courses are listed but are not clickable. Also
 see our presentation in [PDF
-format](https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/rcgTraining.pdf){target="_blank"}.
+format](https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/rcgTraining.pdf){target="_blank"}.
 
 ---
 

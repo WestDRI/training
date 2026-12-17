@@ -95,7 +95,7 @@ practical guidance for researchers considering the adoption of GenAI.
 </p>
 <ul>
 	<li>Speaker: Jillian Anderson</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/genAIForResearch20240319.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/genAIForResearch20240319.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=5zVAd72Fm2E width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/5zVAd72Fm2E"></div>
@@ -177,7 +177,7 @@ using TensorBoard for model monitoring is applicable to projects from across dis
 </p>
 <ul>
 	<li>Speaker: Jillian Anderson</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/tensorBoard20221012.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/tensorBoard20221012.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=y4YGqMcsIxc width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/y4YGqMcsIxc"></div>
@@ -200,7 +200,7 @@ NumPy's `ndarray` and integrate well with other Python libraries such as Pandas.
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
 	<li><a href="https://slides.westdri.ca/torchtensors_webinar" target="_blank">Online slides</a></li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/torchtensors20220119.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/torchtensors20220119.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=n-3h9ucTN4w width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/n-3h9ucTN4w"></div>
@@ -221,7 +221,7 @@ using  <a href="https://pytorch.org" target="_blank">PyTorch</a> as our framewor
 </p>
 <ul>
 	<li>Speaker: Marie-Hélène Burle</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/upscalingPyTorch20211124.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/upscalingPyTorch20211124.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=vtuSFQ_0u0M width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/vtuSFQ_0u0M"></div>

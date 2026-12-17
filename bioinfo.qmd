@@ -41,7 +41,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Tannistha Nandi</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/TannisthaNandi_SingularityContainers_I.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/TannisthaNandi_SingularityContainers_I.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=MXQBUkotZ8Y width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/MXQBUkotZ8Y"></div>
@@ -55,7 +55,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Brian McConeghy</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/bioinfoPipeline20191113.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/bioinfoPipeline20191113.pdf" target="_blank">PDF slides</a></li>
 	<li>workshop <a href="https://github.com/bmcconeghy/bioinformatics_pipeline_with_snakemake_2019-06-27" target="_blank">GitHub page</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=lrs8WkVdIVg width="100%" height="500px" >}} -->
@@ -70,7 +70,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Phillip Richmond</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/shortReadMapping20190403.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/shortReadMapping20190403.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=_SDiZjVliBk width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/_SDiZjVliBk"></div>
@@ -84,7 +84,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Jamie Rosner</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/automatingAnalysisPipelines20181017.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/automatingAnalysisPipelines20181017.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=i30PZq60vfM width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/i30PZq60vfM"></div>
@@ -98,7 +98,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Mya Warren</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/humanVariantDatabase20180411.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/humanVariantDatabase20180411.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=xm6yMk85jd4 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/xm6yMk85jd4"></div>
@@ -112,7 +112,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Karen Mungall</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/detectingStructuralVariants.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/detectingStructuralVariants.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=DX0OXXzyRRs width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/DX0OXXzyRRs"></div>
@@ -126,7 +126,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Kane Tse</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/qualityControlOfNGSData.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/qualityControlOfNGSData.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=7g-WeGl3Oik width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/7g-WeGl3Oik"></div>
@@ -144,7 +144,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Richard Corbett</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/WestGridwebinar-20171206-FFPE.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/WestGridwebinar-20171206-FFPE.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=_c3KHGDhTcQ width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/_c3KHGDhTcQ"></div>
@@ -158,7 +158,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Yussanne Ma</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/WestGridwebinar_GSCdesigningNGSstudy_20171107.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/WestGridwebinar_GSCdesigningNGSstudy_20171107.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=uOypCEAL9rM width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/uOypCEAL9rM"></div>
@@ -172,7 +172,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Simon Chan</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/benchmarkingSimonChan201709.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/benchmarkingSimonChan201709.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=FbTjuOejojk width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/FbTjuOejojk"></div>
@@ -186,7 +186,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Richard Corbett</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/introBioinformatics20170628.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/introBioinformatics20170628.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=lnRkKopf6GU width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/lnRkKopf6GU"></div>

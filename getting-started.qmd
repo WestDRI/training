@@ -58,7 +58,7 @@ the cluster.
 </p>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/fir20250916.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/fir20250916.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=Xmlj7aI3fZI width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/Xmlj7aI3fZI"></div>
@@ -85,7 +85,7 @@ guide you through the best practices for deploying your HPC or HTC computations 
 </p>
 <ul>
 	<li>Speaker: Roman Baranowski</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/bestPractices20241015.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/bestPractices20241015.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=Zowmo6H-AYQ width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/Zowmo6H-AYQ"></div>
@@ -117,7 +117,7 @@ workarounds, bad workflows, and best practices. It was part of a larger WestGrid
 embedded video below starts at the relevant section.
 </p>
 <ul>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/wgTownHall20190301.pdf" target="_blank">Combined PDF slides from all presenters</a>from WestGrid's March 2019 Town Hall</li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/wgTownHall20190301.pdf" target="_blank">Combined PDF slides from all presenters</a>from WestGrid's March 2019 Town Hall</li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=kSWwu_fDraw width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/kSWwu_fDraw"></div>
@@ -133,7 +133,7 @@ embedded video below starts at the relevant section.
 This is an introduction to working on our HPC systems for new users.
 </p>
 <ul>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/introRunningJobs20180919.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/introRunningJobs20180919.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=EY-NIGhCnhQ width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/EY-NIGhCnhQ"></div>
@@ -142,8 +142,8 @@ This is an introduction to working on our HPC systems for new users.
 <!-- ========================================================================================== -->
 </div>
 
-<!-- * [Supercomputing in Canada: An Introduction](https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/introCCWestGridUWinnipeg201809.pdf) (PDF slides) -->
-<!-- * [High Performance Computing: Short Introduction](https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/hpcUMan20190920.pdf) - Univ. of Manitoba perspective (PDF slides) -->
+<!-- * [Supercomputing in Canada: An Introduction](https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/introCCWestGridUWinnipeg201809.pdf) (PDF slides) -->
+<!-- * [High Performance Computing: Short Introduction](https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/hpcUMan20190920.pdf) - Univ. of Manitoba perspective (PDF slides) -->
 <!-- #### Quick guides -->
 <!-- * [WestGrid Backgrounder](https://www.westgrid.ca/files/WestGrid.Backgrounder.2018.pdf) (one-page PDF) -->
 <!-- * [Getting Started with WestGrid & Compute Canada](https://www.westgrid.ca/files/Getting%20Started%20with%20WestGrid%20%26%20Compute%20Canada.pdf) -->
@@ -161,7 +161,7 @@ This is an introduction to working on our HPC systems for new users.
 ## [Linux command line]{#linux}
 
 <!-- Browse the materials from our Introduction to Linux: Command Line Basics (delivered Sept 2017): -->
-<!-- - [View the slides](https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/introLinuxCommandLine20170926.pdf) -->
+<!-- - [View the slides](https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/introLinuxCommandLine20170926.pdf) -->
 <!-- - [Watch the recording](https://www.youtube.com/watch?v=vOrk0OuEU04) -->
 <!-- - [Try the problemset](https://github.com/Phillip-a-richmond/ComputeCanada_EOT/blob/master/IntroToLinuxProblemSet.txt) -->
 
@@ -244,7 +244,7 @@ the cluster.
 </p>
 <ul>
 	<li>Speaker: Chris Want</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/tmux20221123.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/tmux20221123.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=Y1Of3S5iVog width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/Y1Of3S5iVog"></div>
@@ -274,7 +274,7 @@ completions and narrowing selections").
 </p>
 <ul>
 	<li>Speakers: Marie-Hélène Burle and Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/favouriteCLITools20220316.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/favouriteCLITools20220316.pdf" target="_blank">PDF slides</a></li>
 	<li><a href="https://slides.westdri.ca/tools/#" target="_blank">Online slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=nshNKPFDrV8 width="100%" height="500px" >}} -->
@@ -354,7 +354,7 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Ata Roudgar</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/easybuild20211208.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/easybuild20211208.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=l3Vo9ATA3qQ width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/l3Vo9ATA3qQ"></div>
@@ -368,8 +368,8 @@ Click on each webinar for its recording and materials.
 <br>
 <ul>
 	<li>Speaker: Ali Kerrache</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/easybuild20200415.pdf" target="_blank">PDF slides</a></li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/ebExamples20200415.tar.gz" target="_blank">gzipped tar file with examples</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/easybuild20200415.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/compressed/ebExamples20200415.tar.gz" target="_blank">gzipped tar file with examples</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=38AuEQ7Jxn4 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/38AuEQ7Jxn4"></div>

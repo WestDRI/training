@@ -112,7 +112,7 @@ offers indexing, differential archives, and faster extraction.
 </p>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/datasetHacks202505.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/datasetHacks202505.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=wLC28MIs-ak width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/wLC28MIs-ak"></div>
@@ -135,7 +135,7 @@ via the Globus web interface and command line (CLI), as well as how to automate 
 </p>
 <ul>
 	<li>Speakers: Ben Lai and Michael Tang</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/introGlobus202504.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/introGlobus202504.pdf" target="_blank">PDF slides</a></li>
 	<li><a
 	href="https://docs.globus.org/cli" target="_blank">Globus Command Line Interface (CLI) documentation</a></li>
 </ul>
@@ -214,7 +214,7 @@ compression. We focus on file (rather than in-memory) compression, with long-ter
 </p>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/lossy20240423.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/lossy20240423.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=dMSBFH62R3c width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/dMSBFH62R3c"></div>
@@ -305,7 +305,7 @@ the 50-min presentation, but the notes below contain everything.
 <br>
 <ul>
 	<li>Speaker: Gemma Hoad</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/databases20230228.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/databases20230228.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=3uHSXXQwJpQ width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/3uHSXXQwJpQ"></div>
@@ -326,7 +326,7 @@ collaboration, and analysis.
 </p>
 <ul>
 	<li>Speaker: Ian Percel</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/datalad_for_hpc_1_1.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/datalad_for_hpc_1_1.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=IZGlxfdRRno width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/IZGlxfdRRno"></div>
@@ -353,7 +353,7 @@ overlays. We assume no prior knowledge of the container technology.
 </p>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/overlays20230117.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/overlays20230117.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=XGFE0gddMX4 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/XGFE0gddMX4"></div>
@@ -368,7 +368,7 @@ overlays. We assume no prior knowledge of the container technology.
 <br>
 <ul>
 	<li>Speaker: Simon Goring</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/throughput20210303.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/throughput20210303.pdf" target="_blank">PDF slides</a></li>
 	<li><a href="https://throughput-ec.github.io/throughput_docs" target="_blank">Throughput DB documentation</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=WVFfRV2X0HI width="100%" height="500px" >}} -->
@@ -393,8 +393,8 @@ incremental backup of a much larger filesystem.
 </p>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/backup202102.pdf" target="_blank">PDF slides</a></li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/functions202102.sh" target="_blank">Bash script</a> with all function definitions</li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/backup202102.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/other/functions202102.sh" target="_blank">Bash script</a> with all function definitions</li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=VF-gijhrcYE width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/VF-gijhrcYE"></div>
@@ -409,7 +409,7 @@ incremental backup of a much larger filesystem.
 <br>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/xarray20200930.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/xarray20200930.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=xdrcMi_FB8Q width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/xdrcMi_FB8Q"></div>
@@ -424,7 +424,7 @@ incremental backup of a much larger filesystem.
 <br>
 <ul>
 	<li>Speaker: Sergiy Stepanenko</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/acl20191030.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/acl20191030.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=h-iZ2Cz9OTA width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/h-iZ2Cz9OTA"></div>
@@ -451,7 +451,7 @@ manage directories with many files, how to backup and restore your data, and oth
 </p>
 <ul>
 	<li>Speaker: Alex Razoumov</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/dar20190501.zip" target="_blank">ZIP file</a> with slides and bash functions</li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/compressed/dar20190501.zip" target="_blank">ZIP file</a> with slides and bash functions</li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=AeZSPa4aMnk width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/AeZSPa4aMnk"></div>
@@ -466,7 +466,7 @@ manage directories with many files, how to backup and restore your data, and oth
 <br>
 <ul>
 	<li>Speaker: Alex Garnett and Adam McKenzie</li>
-	<li><a href="https://raw.githubusercontent.com/WestGrid/trainingMaterials/gh-pages/materials/rdm20190320.pdf" target="_blank">PDF slides</a></li>
+	<li><a href="https://raw.githubusercontent.com/WestDRI/materials/refs/heads/main/pdf/rdm20190320.pdf" target="_blank">PDF slides</a></li>
 </ul>
 <!-- {{< video https://www.youtube.com/watch?v=ZMl6bZT7ZU0 width="100%" height="500px" >}} -->
 <div class="video-container" data-url="https://www.youtube.com/embed/ZMl6bZT7ZU0"></div>
