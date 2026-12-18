@@ -37,17 +37,17 @@ Tuesday at 10:00am Pacific Time
 For *upcoming webinars*, click the linked titles to view details or register. For *past sessions*, click the
 titles to access recordings and slides.
 
-| TOPIC | DATE | SPEAKER |
-| ----------- | ---- | ------- |
-| title | Jan-26 | speaker |
-| title | Feb-09 | speaker |
-| title | Feb-23 | speaker |
-| useGalaxy | Mar-09 | Jiarui or Charles |
-| title | Mar-23 | speaker |
-| title | Apr-06 | speaker |
-| title | Apr-20 | speaker |
-| title | May-04 | speaker |
-| title | May-18 | speaker |
+| TOPIC                                                | DATE   | SPEAKER            |
+|------------------------------------------------------|--------|--------------------|
+| title                                                | Jan-26 | speaker            |
+| Full Python IDE in Emacs                             | Feb-09 | Marie-Hélène Burle |
+| title                                                | Feb-23 | speaker            |
+| useGalaxy                                            | Mar-09 | Jiarui or Charles  |
+| How to setup a proper backup system on your computer | Mar-23 | Marie-Hélène Burle |
+| title                                                | Apr-06 | speaker            |
+| title                                                | Apr-20 | speaker            |
+| title                                                | May-04 | speaker            |
+| title                                                | May-18 | speaker            |
 
 <!-- hoping to host a ML+MD webinar from ACENET -->
 <!-- good idea to repeat the backup webinar: DAR + borg + vykar -->
@@ -63,26 +63,26 @@ interaction. Popular introductory topics are repeated throughout the year.
 
 <!-- SFU classes start on Wed Sep-09 -->
 
-| TOPIC | DATES | INSTRUCTOR |
-| ------------ | ----- | ---------- |
-| title | Jan-14 | speaker |
-| title | Jan-21 | speaker |
-| title | Jan-28 | speaker |
-| title | Feb-04 | speaker |
-| title | Feb-11 | speaker |
-| title | Feb-25 | speaker |
-| title | Mar-04 | speaker |
-| title | Mar-11 | speaker |
-| title | Mar-18 | speaker |
-| title | Mar-25 | speaker |
-| title | Apr-01 | speaker |
-| title | Apr-08 | speaker |
-| title | Apr-15 | speaker |
-| title | Apr-22 | speaker |
-| title | Apr-29 | speaker |
-| title | May-06 | speaker |
-| title | May-13 | speaker |
-| title | May-20 | speaker |
+| TOPIC | DATES  | INSTRUCTOR |
+|-------|--------|------------|
+| title | Jan-14 | speaker    |
+| title | Jan-21 | speaker    |
+| title | Jan-28 | speaker    |
+| title | Feb-04 | speaker    |
+| title | Feb-11 | speaker    |
+| title | Feb-25 | speaker    |
+| title | Mar-04 | speaker    |
+| title | Mar-11 | speaker    |
+| title | Mar-18 | speaker    |
+| title | Mar-25 | speaker    |
+| title | Apr-01 | speaker    |
+| title | Apr-08 | speaker    |
+| title | Apr-15 | speaker    |
+| title | Apr-22 | speaker    |
+| title | Apr-29 | speaker    |
+| title | May-06 | speaker    |
+| title | May-13 | speaker    |
+| title | May-20 | speaker    |
 
 <!-- certainly repeat bash, HPC, add Julia and Chapel -->
 <!-- no Git for the rest of the school year (too few attendees in October) -->
@@ -98,9 +98,9 @@ interaction. Popular introductory topics are repeated throughout the year.
 
 Workshops offered by other Western Canadian universities will be added here as they are announced.
 
-| DATE | EVENT | VENUE |
-| ---- | ---------- | ---------- |
-| Jan | [title](link){target="_blank"} | Online |
+| DATE | EVENT                          | VENUE  |
+|------|--------------------------------|--------|
+| Jan  | [title](link){target="_blank"} | Online |
 
 <br>
 As always, we welcome suggestions for additional training topics and events. Please email your ideas to
